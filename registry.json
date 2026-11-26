@@ -926,6 +926,12 @@
           "compose_sha256": "6d034166727b2cbbe25506418ee13effa8c44ab93316cbf376c57f1b62d797a3",
           "released_at": "2026-11-16T11:08:08Z",
           "version": "0.1.15"
+        },
+        {
+          "compose_path": "apps/indie-chat/0.1.16/compose.yml",
+          "compose_sha256": "9d7a07d25ef93c262e2b510cf360d318d7b7afc4c560a5b686aa31ba0b763990",
+          "released_at": "2026-11-25T14:49:02Z",
+          "version": "0.1.16"
         }
       ]
     },
