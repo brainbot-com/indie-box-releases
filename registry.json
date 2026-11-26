@@ -963,6 +963,50 @@
       ]
     },
     {
+      "audience": [],
+      "description": "Meetings mit dem Telefon aufnehmen, auf der Box transkribieren und zusammenfassen. Nichts davon verl\u00e4sst die Box.",
+      "icon": "microphone",
+      "id": "indie-minutes-pro",
+      "name": "Minutes Pro",
+      "scope": "public",
+      "variables": [
+        {
+          "description": "Signs you in to Minutes Pro in a browser (the app's card). Press Generate and note it, or type your own of at least 12 characters. Changing it later signs in with the new one; meetings stay.",
+          "generate": "alnum:20",
+          "label": "Password",
+          "name": "INDIE_MINUTES_PRO_PASSWORD",
+          "secret": true
+        },
+        {
+          "description": "Encrypts every recording, transcript and summary on the box. Press Generate, then keep a copy somewhere safe: without this key the meetings cannot be read, and changing it makes the stored meetings unreadable.",
+          "generate": "base64url:32",
+          "label": "Encryption key",
+          "name": "INDIE_MINUTES_PRO_DATA_KEY",
+          "secret": true
+        },
+        {
+          "description": "Shown on your phones, so you can see whose account they record into. You can change it in the recorder too.",
+          "label": "Your name",
+          "name": "INDIE_MINUTES_PRO_NAME",
+          "required": false
+        },
+        {
+          "description": "Leave empty to follow the box's default model (Admin > AI > Model connections). Only a model of this box is used: one of a remote provider gets no transcript.",
+          "label": "Model for summaries",
+          "name": "INDIE_MINUTES_PRO_MODEL",
+          "required": false
+        }
+      ],
+      "versions": [
+        {
+          "compose_path": "apps/indie-minutes-pro/1.0.0/compose.yml",
+          "compose_sha256": "612b68a6bf7b8b657be43f6f6dffd9d843da10a4bbb91640866c440005ad1a93",
+          "released_at": "2026-11-26T12:46:37Z",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
       "audience": [
         "2067da30e99812424dbf7ed89e018446867ae208fed083508e0d0f5dde77cbc7",
         "793eed2ea7811b63310ed9e20a2dfba9a8488063cf70a9271b002441c2835b11"
