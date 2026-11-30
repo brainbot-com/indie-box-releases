@@ -964,7 +964,7 @@
     },
     {
       "audience": [],
-      "description": "Meetings mit dem Telefon aufnehmen, auf der Box transkribieren und zusammenfassen. Nichts davon verl\u00e4sst die Box.",
+      "description": "Record meetings with your phone; the box transcribes and summarizes them. None of it leaves the box.",
       "icon": "microphone",
       "id": "indie-minutes-pro",
       "name": "Minutes Pro",
@@ -995,6 +995,12 @@
           "label": "Model for summaries",
           "name": "INDIE_MINUTES_PRO_MODEL",
           "required": false
+        },
+        {
+          "description": "Shown on the app's privacy page, for people you record: a name and an email address, for example.",
+          "label": "Contact for privacy questions",
+          "name": "INDIE_MINUTES_PRO_PRIVACY_CONTACT",
+          "required": false
         }
       ],
       "versions": [
@@ -1003,6 +1009,12 @@
           "compose_sha256": "612b68a6bf7b8b657be43f6f6dffd9d843da10a4bbb91640866c440005ad1a93",
           "released_at": "2026-11-26T12:46:37Z",
           "version": "1.0.0"
+        },
+        {
+          "compose_path": "apps/indie-minutes-pro/1.1.0/compose.yml",
+          "compose_sha256": "8a41143e4818abd1ccb18067c3cdd4c5bb8dcba3e1673dea58cc384e00103df4",
+          "released_at": "2026-11-26T18:22:17Z",
+          "version": "1.1.0"
         }
       ]
     },
