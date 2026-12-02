@@ -28,6 +28,80 @@
       "description": "Das größte Modell im Katalog. Starke Leistung und der höchste GPU-Speicherbedarf. (Hinweis: ein etwas älteres Modell)"
     },
     {
+      "tag": "qwen3.8-flash-next:125b",
+      "name": "Qwen 3.8 Flash-Next 125B",
+      "description": "Das stärkste Modell, das die Box ausführen kann. Solange es läuft, entlädt die Box ihre anderen Chat-Modelle; ein Wechsel dauert bis zu einer halben Minute. Rechnen Sie mit einem Download von etwa 90 GB.",
+      "min_platform_version": "1.4.0",
+      "engine": "llama-server",
+      "min_free_memory_gib": 77,
+      "min_gpu_memory_gib": 72,
+      "source": {
+        "repo": "unsloth/Qwen3.8-Flash-Next-GGUF",
+        "revision": "f5d175de2cf7f720d45d6064019a81fcf056e986",
+        "quant": "UD-IQ4_XS",
+        "files": [
+          {
+            "path": "UD-IQ4_XS/Qwen3.8-Flash-Next-UD-IQ4_XS-00001-of-00004.gguf",
+            "size": 10946618,
+            "sha256": "93ff23a08e5cd7501f24fa16f5b415d5807d0175e04edd3ed6a7a41b601a4eef"
+          },
+          {
+            "path": "UD-IQ4_XS/Qwen3.8-Flash-Next-UD-IQ4_XS-00002-of-00004.gguf",
+            "size": 49604491008,
+            "sha256": "13d5dc8b93d039e4cfade5a9af7037f10c97f7ec4e53f75bd2e9ae34aae54aeb"
+          },
+          {
+            "path": "UD-IQ4_XS/Qwen3.8-Flash-Next-UD-IQ4_XS-00003-of-00004.gguf",
+            "size": 15256783680,
+            "sha256": "f6b9b5934908a2043732269dd740155d0f921d0763a1dcdd3452246311651f87"
+          },
+          {
+            "path": "UD-IQ4_XS/Qwen3.8-Flash-Next-UD-IQ4_XS-00004-of-00004.gguf",
+            "size": 28800138432,
+            "sha256": "5de8b5dbf89409acc39468decafd4a4a95b13c29d88a14b0356107897829ec36"
+          }
+        ]
+      },
+      "mmproj": {
+        "repo": "unsloth/Qwen3.8-Flash-Next-GGUF",
+        "revision": "f5d175de2cf7f720d45d6064019a81fcf056e986",
+        "files": [
+          {
+            "path": "mmproj-BF16.gguf",
+            "size": 907542944,
+            "sha256": "2e788f8c511d8093c7b43cb87b2fd7e14228340318057f8fb20c86df2efe2355"
+          }
+        ]
+      },
+      "draft": {
+        "repo": "ggml-org/Qwen3.8-Flash-Next-GGUF",
+        "revision": "a3e717e66206086bffa2be26abbbf22e84e93f36",
+        "files": [
+          {
+            "path": "mtp-Qwen3.8-Flash-Next-Q4_0.gguf",
+            "size": 2199652640,
+            "sha256": "a27ac69780379db307a1aabbd9ab1aaf8e9df935c0609d505629dc60455a22de"
+          }
+        ]
+      },
+      "llama": {
+        "ctx_size": 131072,
+        "parallel": 1,
+        "cache_type_k": "q8_0",
+        "cache_type_v": "q8_0",
+        "override_tensor": "per_layer_token_embd.weight=CPU",
+        "spec_type": "draft-mtp",
+        "spec_draft_n_max": 3,
+        "lazy_mode": "on"
+      },
+      "sampling": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0.0
+      }
+    },
+    {
       "tag": "gemma4:e4b",
       "name": "Gemma 4 E4B",
       "description": "Ein kompaktes Modell, das schnell reagiert und sich nahtlos in andere Arbeitslasten einfügt."
