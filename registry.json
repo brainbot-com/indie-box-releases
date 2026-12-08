@@ -834,6 +834,12 @@
           "name": "INDIE_CHAT_SERPER_KEY",
           "required": false,
           "secret": true
+        },
+        {
+          "description": "The product pre-configured for one kind of user. tax: for tax firms (German, mail from agents as drafts only, the correspondence clerk for client and tax office mail, a checklist in the admin's setup). Leave empty for the general product.",
+          "label": "Edition",
+          "name": "INDIE_CHAT_EDITION",
+          "required": false
         }
       ],
       "versions": [
@@ -932,6 +938,12 @@
           "compose_sha256": "9d7a07d25ef93c262e2b510cf360d318d7b7afc4c560a5b686aa31ba0b763990",
           "released_at": "2026-11-25T14:49:02Z",
           "version": "0.1.16"
+        },
+        {
+          "compose_path": "apps/indie-chat/0.1.18/compose.yml",
+          "compose_sha256": "c9b51f8fb3d45c53555073d23dfdd55337f5d750829d9825fd060bcef2f4cdbf",
+          "released_at": "2026-12-01T14:22:59Z",
+          "version": "0.1.18"
         }
       ]
     },
