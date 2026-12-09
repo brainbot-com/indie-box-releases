@@ -4,8 +4,14 @@
     {
       "tag": "qwen3.8:27b",
       "name": "Qwen 3.8 27B",
-      "description": "Das neueste Mitglied der Qwen Serie und der neue Standard: übertrifft die vorherige Version in vielen Aufgaben und bleibt dabei gleichzeitig schnell.",
+      "description": "Der Standard der Box: übertrifft die vorherige Version in vielen Aufgaben und bleibt dabei gleichzeitig schnell.",
       "min_platform_version": "0.6.0"
+    },
+    {
+      "tag": "qwen4:35b-a3b",
+      "name": "Qwen 4 35B",
+      "description": "Die neue Qwen-4-Generation als MoE-Modell: antwortet schnell und versteht auch Bilder. Rechnen Sie mit einem Download von etwa 37 GB.",
+      "min_platform_version": "1.4.0"
     },
     {
       "tag": "qwen3.6:27b",
