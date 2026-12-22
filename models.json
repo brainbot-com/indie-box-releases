@@ -4,14 +4,8 @@
     {
       "tag": "qwen3.8:27b",
       "name": "Qwen 3.8 27B",
-      "description": "Der Standard der Box: übertrifft die vorherige Version in vielen Aufgaben und bleibt dabei gleichzeitig schnell.",
+      "description": "Das neueste Mitglied der Qwen Serie und der neue Standard: übertrifft die vorherige Version in vielen Aufgaben und bleibt dabei gleichzeitig schnell.",
       "min_platform_version": "0.6.0"
-    },
-    {
-      "tag": "qwen4:35b-a3b",
-      "name": "Qwen 4 35B",
-      "description": "Die neue Qwen-4-Generation als MoE-Modell: antwortet schnell und versteht auch Bilder. Rechnen Sie mit einem Download von etwa 37 GB.",
-      "min_platform_version": "1.4.0"
     },
     {
       "tag": "qwen3.6:27b",
@@ -37,7 +31,7 @@
       "tag": "qwen3.8-flash-next:125b",
       "name": "Qwen 3.8 Flash-Next 125B",
       "description": "Das stärkste Modell, das die Box ausführen kann. Solange es läuft, entlädt die Box ihre anderen Chat-Modelle; ein Wechsel dauert bis zu einer halben Minute. Rechnen Sie mit einem Download von etwa 90 GB.",
-      "min_platform_version": "1.5.0",
+      "min_platform_version": "1.4.0",
       "engine": "llama-server",
       "min_free_memory_gib": 77,
       "min_gpu_memory_gib": 72,
